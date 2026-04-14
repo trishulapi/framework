@@ -2,13 +2,7 @@
     "name": "trishulapi/framework",
     "description": "A Light Weight PHP Framework for creating RestFul APIs.",
     "type": "project",
-    "license": "Apache-2.0",
-    "authors": [
-        {
-            "name": "Shyam Dubey",
-            "email": "shyam0853@gmail.com"
-        }
-    ],
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "App\\": "src/"
@@ -22,6 +16,6 @@
         }
     ],
     "require": {
-        "trishulapi/core": "^1.0.1"
+        "trishulapi/core": "^1.0.2"
     }
 }

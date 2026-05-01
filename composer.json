@@ -1,5 +1,6 @@
 {
     "name": "trishulapi/framework",
+    "version":"2.0.0",
     "description": "A Light Weight PHP Framework for creating RestFul APIs.",
     "type": "project",
     "license": "MIT",
@@ -16,6 +17,6 @@
         }
     ],
     "require": {
-        "trishulapi/core": "^1.0.3"
+        "trishulapi/core": "^2.0.0"
     }
 }

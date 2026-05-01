@@ -47,6 +47,7 @@ require_once "vendor/autoload.php";
 
 $app = new App;
 $app->set_env_path(".env");
+$app->set_log_dir("logs");
 
 
 Router::get("/", ["hello"=>"Welcome To Trishul API"]);

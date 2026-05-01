@@ -4,26 +4,26 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6c9c1735a7fe405e42c704c7ffc54c60",
+    "content-hash": "bb9361286692aa03f919a0378766f0d3",
     "packages": [
         {
-            "name": "orionapi/core",
-            "version": "v1.0.0",
+            "name": "trishulapi/core",
+            "version": "2.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/orionapiphp/orionapiphp-core.git",
-                "reference": "2ab0f4eb52284e2653dbdce1289b5f8b07ab6aed"
+                "url": "https://github.com/trishulapi/core.git",
+                "reference": "ea51312ebcbb6495f2f82fe17ac63714beb4f7a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/orionapiphp/orionapiphp-core/zipball/2ab0f4eb52284e2653dbdce1289b5f8b07ab6aed",
-                "reference": "2ab0f4eb52284e2653dbdce1289b5f8b07ab6aed",
+                "url": "https://api.github.com/repos/trishulapi/core/zipball/ea51312ebcbb6495f2f82fe17ac63714beb4f7a2",
+                "reference": "ea51312ebcbb6495f2f82fe17ac63714beb4f7a2",
                 "shasum": ""
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "OrionApi\\Core\\": "src/"
+                    "TrishulApi\\Core\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -36,21 +36,21 @@
                     "email": "shyam0853@gmail.com"
                 }
             ],
-            "description": "A Core Concept Behind orionapi framework Project",
+            "description": "A Core Concept Behind TrishulApi framework.",
             "support": {
-                "issues": "https://github.com/orionapiphp/orionapiphp-core/issues",
-                "source": "https://github.com/orionapiphp/orionapiphp-core/tree/v1.0.0"
+                "issues": "https://github.com/trishulapi/core/issues",
+                "source": "https://github.com/trishulapi/core/tree/v2.0.0"
             },
-            "time": "2025-05-08T12:24:44+00:00"
+            "time": "2026-05-01T18:14:55+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": [],
-    "platform-dev": [],
+    "platform": {},
+    "platform-dev": {},
     "plugin-api-version": "2.6.0"
 }
